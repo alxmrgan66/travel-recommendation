@@ -1,0 +1,6 @@
+- Bora Bora: https://en.wikipedia.org/wiki/Bora_Bora
+- Copacabana Beach: https://en.wikipedia.org/wiki/Copacabana_Beach
+- Angkor Wat: https://en.wikipedia.org/wiki/Angkor_Wat
+- Kinkaku-ji: https://en.wikipedia.org/wiki/Kinkaku-ji
+- Mount Fuji: https://en.wikipedia.org/wiki/Mount_Fuji
+- Sydney Opera House: https://en.wikipedia.org/wiki/Sydney_Opera_House

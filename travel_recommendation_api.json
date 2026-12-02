@@ -1,0 +1,38 @@
+{
+  "beaches": [
+    {
+      "name": "Bora Bora, French Polynesia",
+      "imageUrl": "images/bora-bora.jpg",
+      "description": "A tropical paradise with turquoise waters and beautiful white sandy beaches."
+    },
+    {
+      "name": "Copacabana Beach, Brazil",
+      "imageUrl": "images/copacabana.jpg",
+      "description": "An iconic beach in Rio de Janeiro surrounded by vibrant city life."
+    }
+  ],
+  "temples": [
+    {
+      "name": "Angkor Wat, Cambodia",
+      "imageUrl": "images/angkor-wat.jpg",
+      "description": "A magnificent ancient temple complex and UNESCO World Heritage Site."
+    },
+    {
+      "name": "Kinkaku-ji, Japan",
+      "imageUrl": "images/kinkaku-ji.jpg",
+      "description": "A historic Zen Buddhist temple famous for its golden pavilion."
+    }
+  ],
+  "countries": [
+    {
+      "name": "Japan",
+      "imageUrl": "images/japan.jpg",
+      "description": "Discover historic traditions, modern cities and spectacular mountain landscapes."
+    },
+    {
+      "name": "Australia",
+      "imageUrl": "images/australia.jpg",
+      "description": "Explore Sydney, unique wildlife and extraordinary natural attractions."
+    }
+  ]
+}

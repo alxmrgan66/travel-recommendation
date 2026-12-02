@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TravelQuest - Explore the World</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+  <a class="brand" href="index.html">✈ TravelQuest</a>
+  <a href="index.html">Home</a>
+  <a href="about.html">About Us</a>
+  <a href="contact.html">Contact Us</a>
+  <div class="search">
+    <input type="text" id="searchInput" placeholder="Search destinations">
+    <button id="searchBtn">Search</button>
+    <button id="clearBtn">Clear</button>
+  </div>
+</nav>
+<main>
+<section class="hero">
+<h1>EXPLORE<br>DREAM<br>DISCOVER</h1>
+<p>Discover extraordinary destinations around the world. TravelQuest helps you explore beautiful beaches, historic temples and fascinating countries through personalized travel recommendations.</p>
+<button onclick="document.getElementById('searchInput').focus()">Explore Now</button>
+</section>
+<section id="results"></section>
+</main>
+<script src="travel_recommendation.js"></script>
+</body>
+</html>
